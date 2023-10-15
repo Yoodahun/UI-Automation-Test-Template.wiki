@@ -37,7 +37,7 @@ commandLine option으로는 기본적으로 아래의 값을 설정해줄 수 �
 |key|value|description|
 |---|---|---|
 |`--platform`|`pc_web`, `android`, `ios`, `android_chrome`, `ios_safari`|입력값에 맞는 드라이버를 생성하므로 **필수적** 으로 입력되어야합니다.|
-|`--alluredir`|allure report 파일을 생성하기 위한 디렉토리 경로를 전달합니다.|
+|`--alluredir`|리포트 생성을 위한 파일경로 | allure report 파일을 생성하기 위한 디렉토리 경로를 전달합니다.|
 
 
 
